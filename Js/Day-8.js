@@ -13,7 +13,7 @@ while (num >= 1) {
 while (num <= 10) {
     console.log(num)
     num += 1
-}*?
+}*/
 
 
 
@@ -40,8 +40,19 @@ while (count <= 10) {
 
 //DO WHILE LOOP
 
-let count = 0
-do {
-    console.log(count)
-    count +=2
-} while (count >= 20)
+//let count = 0
+//do {
+//    console.log(count)
+  //  count +=2
+//} while (count >= 20)
+
+// for loop
+for (let i = 0; i<10; i++) {
+// code you want to run
+}
+
+// challange - print 1 - 50 in your console using the for loop
+
+for (let i = 1; i <=50; i++) {
+    console.log(i)
+}
