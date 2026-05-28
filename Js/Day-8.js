@@ -47,12 +47,38 @@ while (count <= 10) {
 //} while (count >= 20)
 
 // for loop
-for (let i = 0; i<10; i++) {
+//for (let i = 0; i<10; i++) {
 // code you want to run
-}
+//}
 
 // challange - print 1 - 50 in your console using the for loop
 
-for (let i = 1; i <=50; i++) {
-    console.log(i)
-}
+//for (let i = 1; i <=50; i++) {
+ //   console.log(i)
+//}
+
+
+//ARRAYS
+
+const myArray = ["Asiya", 4, "Jemilla", true, undefined, [1,2,3,], false, "Gift", "Nartha", "Deborah", "Today is a great day", "Victoria is paying attention"]
+//console.log(myArray. length)
+//console.log(myArray[12])
+//console.log(myArray[6])
+//let length = myArray. length
+//console.log(myArray[length -1])
+
+//myArray.push("laptop")
+//console.log(myArray)
+
+//myArray.pop()
+
+
+myArray.unshift("Emmanuel")
+console.log(myArray)
+
+console.log(myArray. length)
+
+myArray.shift()
+console.log(myArray)
+
+console.log(myArray. indexOf ("Nartha"))
